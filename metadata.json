@@ -1,0 +1,6 @@
+{
+  "name": "TaskNest",
+  "description": "A clean, modern student task organizer and daily to-do dashboard with persistent local storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
